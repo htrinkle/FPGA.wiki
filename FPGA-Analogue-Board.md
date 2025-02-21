@@ -1,6 +1,6 @@
 ## Analogue Acquisition Board
 
-<img src="FPGA_Analog_Board_3d.jpg" alt="isolated" width="200"/>
+<img src="../../images/FPGA_Analog_Board_3d.jpg" alt="isolated" width="200"/>
 
 ### Specifications
 
