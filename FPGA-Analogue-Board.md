@@ -49,7 +49,4 @@ General Purpose Pins
 
 #### Analog In/Out Headers
 
-#### Misc 
-
-
-## Fun with Verilog
+#### Misc IO
