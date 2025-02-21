@@ -1,6 +1,6 @@
 # Data Sheets 
 ## FPGA
-[[https://cdrdv2-public.intel.com/654376/cyc2_cii5v1.pdf|EP2C5T144]]
+[EP2C5T144](https://cdrdv2-public.intel.com/654376/cyc2_cii5v1.pdf)
 
 ## ADC
 
