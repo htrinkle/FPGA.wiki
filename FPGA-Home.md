@@ -1,4 +1,6 @@
-FPGA Analog Board Wiki
+# Analog Board
+
+[[FPGA Analogue Board]]
 
 # Hardware Design
 
