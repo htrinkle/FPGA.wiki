@@ -3,11 +3,15 @@
 [EP2C5T144](https://cdrdv2-public.intel.com/654376/cyc2_cii5v1.pdf)
 
 ## ADC
+[AD9288 ADC](https://www.analog.com/static/imported-files/Data_Sheets/AD9288.pdf)
 
 ## DAC
+[AD9708 DAC](https://www.analog.com/static/imported-files/Data_Sheets/AD9288.pdf)
 
 ## Wemos ESP32-S2 Mini
-
+[Wemos Product Wiki](https://www.wemos.cc/en/latest/s2/s2_mini.html)
+[Schematic](https://www.wemos.cc/en/latest/_static/files/sch_s2_mini_v1.0.0.pdf)
+[ESP32-S2 Data Sheet](https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf)
 
 # Pin-Out
 ## ADC and DAC Pinout
