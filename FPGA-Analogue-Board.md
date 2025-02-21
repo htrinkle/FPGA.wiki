@@ -8,6 +8,7 @@
 - 24MHz Osc
 - 1x AD9288-100 Dual 8 Bit 100 MSPS ADC
 - 2x AD9708 8 Bit 100 MSPS DAC
+- Wemos ESP32-S2 mini (via socket) 
 
 ## User Guide
 [[User Guide]]
