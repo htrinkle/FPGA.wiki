@@ -13,4 +13,4 @@
 [[User Guide]]
 
 ## Hardware Design
-[[FPGA Analogue Board Hardware]]
+[[FPGA Analogue Board Hardware Design]]
