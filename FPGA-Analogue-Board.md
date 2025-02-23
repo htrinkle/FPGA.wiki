@@ -10,7 +10,7 @@ The main differentiator of this board over commercial offerings is that it is mo
 
 ## Application Ideas
 
-|------------------ -------|--------------------------------------------------------------------------------------------|
+|--------------------------|--------------------------------------------------------------------------------------------|
 | Application              | Discussion                                                                                 |
 |--------------------------|--------------------------------------------------------------------------------------------|
 | DSO + Function Generator | Mainly for learning and testing things out.  There are plenty of better options available. | 
