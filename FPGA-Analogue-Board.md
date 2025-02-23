@@ -10,17 +10,12 @@ The main differentiator of this board over commercial offerings is that it is mo
 
 ## Application Ideas
 
-|--------------------------|--------------------------------------------------------------------------------------------|
 | Application              | Discussion                                                                                 |
 |--------------------------|--------------------------------------------------------------------------------------------|
 | DSO + Function Generator | Mainly for learning and testing things out.  There are plenty of better options available. | 
-|--------------------------|--------------------------------------------------------------------------------------------|
 | Bode Analyser            | Useful for PSU SMPS control loop analysis                                                  |
-|--------------------------|--------------------------------------------------------------------------------------------|
 | Impedance Analyser       | Especially allowing impedance to be analysed at various frequencies up to at least 2MHz    |
-|--------------------------|--------------------------------------------------------------------------------------------|
 | Software defined radio   | Why not?  Seems like everyone else has tried to do this.                                   |
-|--------------------------|--------------------------------------------------------------------------------------------|
 
 ## Design Requirements
 
