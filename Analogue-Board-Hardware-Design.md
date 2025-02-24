@@ -16,3 +16,12 @@ The selected ADC is the AD9288. It is rated to 100MSPS, dual channel, and was av
 According to the FPGA data sheet, it is sufficient to apply core and IO voltages concurrently without any careful sequencing.  Therefore, to keep things simple, linear regulators were used for 3.3V (digital) and 1.2V (core) voltages.  A separate regulator was used for analog VCC (also 3.3V) to keep analog noise low.  All regulators were of the LM1117 style.  The board contains an onboard active crystal oscillator.  To prevent this from injecting noise back into the power rail a ferrite bead π-type filter was inserted into the oscillator supply.  
 
 Power supply decoupling was provided via R0603 multi-layer ceramic capacitors as close to the power pins as possible.  Given the small physical size of these capacitors (therefore low inductance) the 10n/100n/10u decoupling scheme as replaced by simply using the largest readily available capacitors (1uF - 10uF based on availability).  In less critical applications larger R0805 decoupling capacitors were used for easier hand-soldering.
+
+# PCB Stack and High-Speed Wiring
+
+A 4-layer PCB (signal, GND, power, signal) was selected in order to provide a relatively continuous ground-plane.  All high-speed wiring was placed on the top signal layer such that the return path does not involve the power layer.  
+
+All high speed wiring was kept as short as possible (<< wavelength at 100Mhz) such that transmission line effects could be neglected.  Series resistors (nominally 56 ohm) are included to reduce the output buffer current draw spikes on switching.  This is especially relevant for the ADC output signals.  High-frequency trace widths were kept as thin as possible (20% margin over manufacturing house specifications). Signal path length matching was deemed unnecessary as propagation delays should be much less than the clock period.  Also, FPGA IO assignment was selected to keep wiring lengths similar in the first place.
+
+# FPGA Strapping and Programming Pins
+
