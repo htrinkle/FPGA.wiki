@@ -40,6 +40,14 @@ Peripherals are all clocked via FPGA IO pins.  A more traditional scheme would h
 
 <img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20JTAG%20and%20AS%20Config.jpg" alt="JTAG Config" width="400"/>
 
+# Analog Input Circuit
+
+Analog input schematic follows the AD9288 datasheet.  Note that no on-board input buffers are provided.  The board does include under-voltage protection diodes on all analog inputs (not shown) such that a split-supply analog board may be used safely.  PCB layout is intended to allow analog sub-circuit to plug in via pin headers - an "analog I/O shield".
+
 <img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20In.jpg" alt="AD9288 ADC" width="400"/>
+
+# Analog Output Circuit
+
+DAC circuit also follows datasheet schematics.  A single-supply (mid-supply biased) output driver is included on the board.  Separate break-out of differential DAC outputs is available but not expected to be used and therefore should not be populated. Ground and power planes have been cut-out under the inverting inputs of the opamp to reduce peaking.  A series resistor is also included close to the op-amp output to avoid capacitive loading.  Any 40MHz+ sot23-5 opamp should be useable.    
 
 <img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20Out.jpg" alt="AD9708 DAC" width="400"/>
