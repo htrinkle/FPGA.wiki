@@ -38,5 +38,8 @@ Peripherals are all clocked via FPGA IO pins.  A more traditional scheme would h
 - MSEL0/1 strapped to ground to enable 20MHz AS configuration.  An EPCS4 config PROM will be included to support AS configuration.  JTAG configuration will also be available.  The JTAG interface can be used to program the config prom via the FPGA, so no additional programming interface is needed for the EPCS4.
 - All programming wiring is as per datasheet:
 
-<img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20JTAG%20and%20AS%20Config.jpg" alt="isolated" width="400"/>
+<img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20JTAG%20and%20AS%20Config.jpg" alt="JTAG Config" width="400"/>
 
+<img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20In.jpg" alt="AD9288 ADC" width="400"/>
+
+<img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20Out.jpg" alt="AD9708 DAC" width="400"/>
