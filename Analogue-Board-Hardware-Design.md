@@ -23,7 +23,7 @@ A 4-layer PCB (signal, GND, power, signal) was selected in order to provide a re
 
 All high speed wiring was kept as short as possible (<< wavelength at 100Mhz) such that transmission line effects could be neglected.  Series resistors (nominally 56 ohm) are included to reduce the output buffer current draw spikes on switching.  This is especially relevant for the ADC output signals.  High-frequency trace widths were kept as thin as possible (20% margin over manufacturing house specifications). Signal path length matching was deemed unnecessary as propagation delays should be much less than the clock period.  Also, FPGA IO assignment was selected to keep wiring lengths similar in the first place.
 
-# Clock
+# Onboard Clock
 
 The board contains an onboard active crystal oscillator.  To prevent this from injecting noise back into the power rail a ferrite bead π-type filter was inserted into the oscillator supply. 
 
@@ -51,3 +51,7 @@ Analog input schematic follows the AD9288 datasheet.  Note that no on-board inpu
 DAC circuit also follows datasheet schematics.  A single-supply (mid-supply biased) output driver is included on the board.  Separate break-out of differential DAC outputs is available but not expected to be used and therefore should not be populated. Ground and power planes have been cut-out under the inverting inputs of the opamp to reduce peaking.  A series resistor is also included close to the op-amp output to avoid capacitive loading.  Any 40MHz+ sot23-5 opamp should be useable.    
 
 <img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20Out.jpg" alt="AD9708 DAC" width="400"/>
+
+# MCU
+
+The board contains a socket for the Wemos ESP32-S2 mini, providing compute and WiFi onboard.  The primary data transfer mechanism is intended to be SPI.  Additional MCU-FPG interconnects are provided for additional handshake or even data signals.  All MCU-FPGA interconnect is provided with series resistors to minimize ringing and also allow isolation of select MCU pins that may then be used for other purposes such as driving "shields".  I2C breakout is provided with pin configuration matching common low-cost I2C OLED displays. Further MCU pins are broken out to various headers to drive external peripherals or control any analogue daughter boards.
