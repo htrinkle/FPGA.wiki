@@ -31,6 +31,12 @@ The board contains a socket for the Wemos ESP32-S2 mini, providing compute and W
 
 The selected ADC is the AD9288. It is rated to 100MSPS, dual channel, and was available for under $10USD from LCSC.  The AD9708 as selected for the DAC function.  Again, 100MSPS, low cost, and good availability.  I suspect that the MS9708 may also work as a clone.  These devices, as well as any high-performance op-amps should really be bought from reputable dealers.  The risk of fakes is otherwise too great, and actual shipped device may have defects, or may even be an entirely different chip.  
 
+# Analog Input Circuit
+
+Analog input schematic follows the AD9288 datasheet. Note that no on-board input buffers are provided. The board does include under-voltage protection diodes on all analog inputs (not shown) such that a split-supply analog board may be used safely. PCB layout is intended to allow analog sub-circuit to plug in via pin headers - an "analog I/O shield".
+
+https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20In.jpg
+
 # Analog Output Circuit
 
 DAC circuit also follows datasheet schematics.  A single-supply (mid-supply biased) output driver is included on the board.  Separate break-out of differential DAC outputs is available but not expected to be used and therefore should not be populated. Ground and power planes have been cut-out under the inverting inputs of the opamp to reduce peaking.  A series resistor is also included close to the op-amp output to avoid capacitive loading.  Any 40MHz+ sot23-5 opamp should be useable.    
