@@ -35,7 +35,7 @@ The selected ADC is the AD9288. It is rated to 100MSPS, dual channel, and was av
 
 Analog input schematic follows the AD9288 datasheet. Note that no on-board input buffers are provided. The board does include under-voltage protection diodes on all analog inputs (not shown) such that a split-supply analog board may be used safely. PCB layout is intended to allow analog sub-circuit to plug in via pin headers - an "analog I/O shield".
 
-https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20In.jpg
+<img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20In.jpg" alt="AD9288 ADC" width="400"/>
 
 # Analog Output Circuit
 
