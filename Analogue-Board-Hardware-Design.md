@@ -47,7 +47,7 @@ DAC circuit also follows datasheet schematics.  A single-supply (mid-supply bias
 
 According to the FPGA data sheet, it is sufficient to apply core and IO voltages concurrently without any careful sequencing.  Therefore, to keep things simple, linear regulators were used for 3.3V (digital) and 1.2V (core) voltages.  A separate regulator was used for analog VCC (also 3.3V) to keep analog noise low.  All regulators were of the LM1117 style.
 
-Power supply decoupling was provided via R0603 multi-layer ceramic capacitors as close to the power pins as possible.  Given the small physical size of these capacitors (therefore low inductance) the 10n/100n/10u decoupling scheme as replaced by simply using the largest readily available capacitors (1uF - 10uF based on availability).  In less critical applications larger R0805 decoupling capacitors were used for easier hand-soldering.
+Power supply decoupling was provided via R0603 multi-layer ceramic capacitors as close to the power pins as possible.  Given the small physical size of these capacitors (therefore low inductance) the 10n/100n/10u decoupling scheme is not required.  Instead, the design uses the largest readily available capacitors (1uF to 10uF based on junk-box availability).  In less critical locations on the board, larger R0805 decoupling capacitors were used for easier hand-soldering.
 
 # PCB Stack and High-Speed Wiring
 
