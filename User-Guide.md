@@ -32,6 +32,8 @@
 
 ## ESP32-FPGA Communication Pinout
 
+<image src="https://github.com/htrinkle/FPGA/blob/main/images/Lolin%20FPGA.jpg">
+
 SPI Bus - ESP32 as master
 
 |      | FPGA | ESP32 |
