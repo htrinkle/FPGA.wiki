@@ -25,7 +25,7 @@ Peripherals are all clocked via FPGA IO pins.  A more traditional scheme would h
 
 # MCU
 
-The board contains a socket for the Wemos ESP32-S2 mini, providing compute and WiFi onboard.  The primary data transfer mechanism is intended to be SPI.  Additional MCU-FPG interconnects are provided for additional handshake or even data signals.  All MCU-FPGA interconnect is provided with series resistors to minimize ringing and also allow isolation of select MCU pins that may then be used for other purposes such as driving "shields".  I2C breakout is provided with pin configuration matching common low-cost I2C OLED displays. Further MCU pins are broken out to various headers to drive external peripherals or control any analogue daughter boards.
+The board contains a socket for the LOLIN S2 mini (ESP32 S2), providing compute and WiFi onboard.  The primary data transfer mechanism is intended to be SPI.  Additional MCU-FPGA interconnects are provided for additional handshake or even data signals.  All MCU-FPGA interconnect is provided with series resistors to minimize ringing and also allow isolation of select MCU pins that may then be used for other purposes such as driving "shields".  I2C breakout is provided with pin configuration matching common low-cost I2C OLED displays. Further MCU pins are broken out to various headers to drive external peripherals or control any analogue daughter boards.
 
 # ADC and DAC Selection
 
