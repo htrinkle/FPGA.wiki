@@ -24,6 +24,7 @@
 ## Board IO Connectors
 
 <image src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20Board%20IO%20Headers.jpg">
+
 - Blue-shaded pins are FPGA
 - Yellow-shaded pins are ESP32 GPIO
 
