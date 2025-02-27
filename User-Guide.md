@@ -21,6 +21,12 @@
 
 # Pin-Out
 
+## Board IO Connectors
+
+<image src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20Board%20IO%20Headers.jpg">
+- Blue-shaded pins are FPGA
+- Yellow-shaded pins are ESP32 GPIO
+
 ## ADC and DAC Pinout
 
 |       | CLK | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  |
@@ -56,9 +62,3 @@ General Purpose Pins
 |      | 60   | 40    |
 |      | 58   | 38    |
 |      | 51   | 33    |
-
-## PMOD Connector Pinout
-
-## Analog In/Out Headers
-
-## Misc IO
