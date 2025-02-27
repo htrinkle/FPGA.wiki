@@ -11,7 +11,7 @@
 
 [AD9708 DAC](https://www.analog.com/static/imported-files/Data_Sheets/AD9288.pdf)
 
-## Lolin S2 mini (Wemos ESP32-S2 Mini)
+## Lolin32 S2 mini (Wemos ESP32-S2 Mini)
 
 [Wemos Product Wiki](https://www.wemos.cc/en/latest/s2/s2_mini.html)
 
