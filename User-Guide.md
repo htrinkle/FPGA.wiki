@@ -28,6 +28,10 @@
 - Blue-shaded pins are FPGA
 - Yellow-shaded pins are ESP32 GPIO
 
+## Clock
+
+- Onboard crystal oscillator: Pin 17
+
 ## ADC and DAC Pinout
 
 |       | CLK | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  |
