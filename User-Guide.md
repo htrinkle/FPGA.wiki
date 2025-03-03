@@ -1,4 +1,9 @@
 # Data Sheets 
+
+## Cautions
+
+- The Channel A DAC re-uses the nCEO programming pin.  By default, this pin is assigned for programing and needs to be re-assigned for user IO.  On the assignment->device menu there is a button for "device_and_pin_options" which has a "Dual-Purpose Pins" category, where this assignment can be made.
+
 ## FPGA
 
 [EP2C5T144](https://cdrdv2-public.intel.com/654376/cyc2_cii5v1.pdf)
