@@ -39,7 +39,15 @@ Analog input schematic follows the AD9288 datasheet. Note that no on-board input
 
 # Analog Output Circuit
 
-DAC circuit also follows datasheet schematics.  A single-supply (mid-supply biased) output driver is included on the board.  Separate break-out of differential DAC outputs is available but not expected to be used and therefore should not be populated. Ground and power planes have been cut-out under the inverting inputs of the opamp to reduce peaking.  A series resistor is also included close to the op-amp output to avoid capacitive loading.  Any 40MHz+ sot23-5 opamp should be useable.    
+DAC circuit also follows datasheet schematics.  A single-supply (mid-supply biased) output driver is included on the board.  The DAC loading (Current setting resistor and load resistors) component values are indicative only.  According to the data sheet, the full-scale current should be in the range 2ma to 20ma, corresponding to a valid R_set range of 19K to 2K respectively.  Separate break-out of differential DAC outputs is available but not expected to be used and therefore should not be populated. 
+
+| R_set | R_load | I_full_scale | V_out_pp |
+|-|-|-|-|
+| 4K | 51 | 9.6 ma | 979 mV |
+| 10K | 100 | 3.8 ma | 768 mV |
+| 10K | 130 | 3.8 ma | 998 mV |
+
+Ground and power planes have been cut-out under the inverting inputs of the opamp to reduce peaking.  A series resistor is placed close to the op-amp output to prevent gain "peaking" for capacitive loads.  Any 40MHz+ sot23-5 opamp should be useable.  Most data sheets recommend a minimum gain of x2 to control high-frequency roll-off.  Even unity-gain-stable op-amps typically still exhibit gain "peaking".  Final component selection will be in consultation of data sheet for selected op-amp.  Also note that provision of a capacitor in parallel with the feedback resistor has been provided on the board.  Use of this is again subject to final component selection and testing of frequency response.  
 
 <img src="https://github.com/htrinkle/FPGA/blob/main/images/FPGA%20Analog%20Out.jpg" alt="AD9708 DAC" width="400"/>
 
