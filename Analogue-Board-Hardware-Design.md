@@ -41,7 +41,7 @@ Analog input schematic follows the AD9288 datasheet. Note that no on-board input
 
 DAC circuit also follows datasheet schematics.  A single-supply (mid-supply biased) output driver is included on the board.  The DAC loading (Current setting resistor and load resistors) component values are indicative only.  According to the data sheet, the full-scale current should be in the range 2ma to 20ma, corresponding to a valid R_set range of 19K to 2K respectively.  Separate break-out of differential DAC outputs is available but not expected to be used and therefore should not be populated. 
 
-| R_set | R_load | I_full_scale | V_out_pp |
+| R_set | R_load | I_full_scale | V_dac_pp |
 |-|-|-|-|
 | 4K | 51 | 9.6 ma | 979 mV |
 | 10K | 100 | 3.8 ma | 768 mV |
